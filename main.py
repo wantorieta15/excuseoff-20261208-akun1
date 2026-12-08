@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "I flipped the feature flag at 02:47 to test it on 4 million users. The rollback worked. The apology is still deploying."
+ENTRY = "I set the retry limit to infinite at 02:47 so nothing would ever fail. 4 million users are still waiting. The apology is still deploying."
 
 def main():
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output"
